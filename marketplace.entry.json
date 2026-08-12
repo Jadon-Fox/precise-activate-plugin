@@ -1,0 +1,11 @@
+{
+  "name": "precise-activate",
+  "description": "Precise Activate — zero-deviation agentic execution. /activate + morph-shared + planner/implementer/verifier.",
+  "category": "workflow",
+  "source": {
+    "source": "url",
+    "url": "https://github.com/Jadon-Fox/precise-activate-plugin.git"
+  },
+  "homepage": "https://github.com/Jadon-Fox/precise-activate-plugin",
+  "keywords": ["activate", "precise-activate", "morph-shared"]
+}
